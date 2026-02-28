@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Pojedt 5</title>
+</head>
+<body>
+     <h1>
+           <mark style="margin-left:450px;">
+           Student Data Collection From
+           </mark>
+     </h1>
+      <p style="margin-left:350px;">
+           <b>Please fill all the details carefully.</b>
+           <i> All fields are mandatory. </i>
+           <u>Make sure information is correct. </u>
+      </p>
+
+ <hr>
+
+ <form>
+      <fieldset>
+      <legend>Personal information</legend>
+
+      <label for="full name">Full Name:</label>
+      <input type="text" id="fullname" name="Fullname" placeholder="Enter your full name" required>
+      <br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      <br><br>
+
+      <label for="password">password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter password" required>
+      <br><br>
+
+      <label for="age">Age:</label>
+      <input type="age" id="age" name="age" >
+      <br><br>
+
+      <label for="dob">Date of Brith:</label>
+      <input type="date" id="dob" name="dob" placeholder="" required>
+      <br><br>
+
+      <label for="upload photo">Upload Photo:</label>
+      <input type="file" id="upload photo" name="upload photo" placeholder="Choose File" required>
+      <br><br>
+      </fieldset>
+
+           <fieldset>
+           <legend>Acadmic information</legend>
+
+           <label for="branch">Branch:</label>
+           <input type="radio" name="Branch" value="BCA">Branch
+           <input type="radio" name="Branch" value="B.Tech">B.Tech
+           <br><br>
+           
+           <label for="skills">Skills:</label>
+           <input type="radio" name="skills" value="HTML">HTML 
+           <input type="radio" name="skills" value="css">CSS 
+           <input type="radio" name="skills" value="javascript">JavaScript 
+           <input type="radio" name="skills" value="python">Python 
+           <br><br>
+
+           <label for="selectyear">Select Year:</label>
+           <select name="year">
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+           </select>
+           <br><br>
+
+           <label for="portfoliourl">Portfolio URL:</label>
+           <input type="url" id="portfoliourl" name="portfoliourl" placeholder="https:\\example.com" required>
+           <br><br>
+
+           <label for="studytime">Study Time:</label>
+           <input type="time" name="studytime" id="studytime" required>
+           <br><br>
+
+           <label for="preferredweek">Perferred Week:</label>
+           <input type="week" name="preferredweek" id="preferredweek" required>
+           <br><br>
+
+           <label for="preferredmonth">Perferred Month:</label>
+           <input type="month" name="preferredmonth" id="preferredmonth" required>
+           <br><br>
+           
+           <label for="date&timeofadmission">Date & Time of Admission:</label>
+           <input type="datetime-local" name="date&timeofadmission" id="date&timeofadmission" required>
+           <br><br>
+           </fieldset>
+      
+      <fieldset>
+      <legend>Feedback Section </legend>
+
+      <label for="rateyourhtmlknowledge(0-10)">Rate Your HTML Knowledge (0-10):</label>
+      <input type="range" name="rateyourhtmlknowledge" min="0" max="10" required>
+      <br><br>
+
+      <p>Write Your Feedback</p>
+      <textarea name="Feedback" rows="4" cols="40" placeholder="Write your feedback here... ">
+      </textarea>
+      <br><br>
+
+      <p>
+           <mark>Note:</mark>
+           Range is between 0 to 10.
+      </p>
+      <br><br>
+      </fieldset>
+      <br><br>
+
+      <input style="margin-left:570px;" type="submit" value="submit form">
+      <input type="reset" value="reset form">
+      
+ <hr>
+
+ <p style="margin-left:470px;"> 
+      <b>Thank you for registering!</b>
+      <i>We will contact you soon.</i>
+ </p>
+ </form>
+</body>
+</html>
